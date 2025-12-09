@@ -10,4 +10,4 @@ app.listen(PORT,() => {
     console.log(`server is running at http://localhost:${PORT}`)
 });
 
-//to run it open terminal and type node index.js
+//to run it open terminal and type node index.js then go to localhost //
